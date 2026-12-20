@@ -1,0 +1,32 @@
+{
+  "name": "melitia",
+  "version": "0.1.0",
+  "description": "MELITIA — Local-first AI software engineering environment.",
+  "author": "Sufiyan Rajput",
+  "type": "module",
+  "bin": {
+    "melitia": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "start": "node dist/cli/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.3.3",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "chalk": "^5.4.1",
+    "commander": "^14.0.0",
+    "ora": "^8.2.0",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

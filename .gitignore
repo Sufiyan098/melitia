@@ -1,0 +1,20 @@
+node_modules/
+dist/
+
+# Build and editor artifacts
+*.tsbuildinfo
+*.bak
+*.workspace-backup
+
+# Local backups
+backup-before-workspaces/
+
+# Generated research datasets
+data/research/
+
+# Environment secrets
+.env
+.env.*
+
+# Stray empty artifact
+/{
